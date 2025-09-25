@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>您的專屬理財夥伴</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f0f4f8; /* 柔和的藍灰色背景 */
+            color: #334155;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .profile-picture {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #6366f1; /* 品牌色邊框 */
+            margin: 0 auto 1.5rem;
+            animation: scaleIn 0.5s ease-out;
+        }
+        @keyframes scaleIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #1e293b;
+        }
+        .tagline {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #64748b;
+            margin-bottom: 2rem;
+        }
+        .link-button {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            background-color: #6366f1; /* 主要品牌色 */
+            color: white;
+            font-weight: 700;
+            border-radius: 12px;
+            transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+            text-decoration: none;
+            margin-bottom: 1rem;
+        }
+        .link-button:hover {
+            transform: translateY(-5px);
+            background-color: #4f46e5;
+            box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+        }
+        .social-icons {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+        .social-icon-link {
+            transition: transform 0.3s ease;
+        }
+        .social-icon-link:hover {
+            transform: scale(1.1);
+        }
+        .icon {
+            width: 32px;
+            height: 32px;
+            fill: #94a3b8; /* 圖示顏色 */
+            transition: fill 0.3s ease;
+        }
+        .social-icon-link:hover .icon {
+            fill: #6366f1;
+        }
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            .profile-picture {
+                width: 100px;
+                height: 100px;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            .link-button {
+                padding: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 形象照 -->
+        <img class="profile-picture" src="https://placehold.co/120x120/E2E8F0/A0AEC0?text=你的照片" alt="會計師專業形象照">
+
+        <!-- 專業標語 -->
+        <h1>您的專屬理財夥伴</h1>
+        <p class="tagline">從稅務規劃到資產管理，為您打造穩健的財富藍圖。</p>
+
+        <!-- 核心服務連結 -->
+        <a href="#link1" class="link-button">
+            預約免費諮詢
+        </a>
+        <a href="#link2" class="link-button">
+            我的理財服務項目
+        </a>
+        <a href="#link3" class="link-button">
+            客戶成功案例分享
+        </a>
+        <a href="#link4" class="link-button">
+            閱讀我的理財文章
+        </a>
+        <a href="#link5" class="link-button">
+            關於我：專業背景與證照
+        </a>
+
+        <!-- 社群媒體連結 -->
+        <div class="social-icons">
+            <a href="#fb-link" class="social-icon-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icon"><path d="M12 2C6.477 2 2 6.477 2 12c0 5.016 3.655 9.186 8.441 9.873v-7.005h-2.522v-2.868h2.522v-2.196c0-2.493 1.496-3.868 3.754-3.868 1.094 0 2.053.082 2.33.118v2.666h-1.58c-1.248 0-1.495.59-1.495 1.464v1.92h2.955l-.462 2.868h-2.493v7.005C18.345 21.186 22 17.016 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            </a>
+            <a href="#linkedin-link" class="social-icon-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icon"><path d="M22 11.239v-1.239h-3.961c.018-.168.031-.339.031-.511 0-2.92-2.378-5.291-5.321-5.291-2.943 0-5.32 2.371-5.32 5.291 0 2.92 2.377 5.291 5.32 5.291.171 0 .343-.013.511-.031v3.961h-2.239c-2.791 0-5.061-2.27-5.061-5.061v-6.914h5.061v2.174h.072c.683-1.267 2.099-2.091 3.655-2.091 2.345 0 4.256 1.911 4.256 4.256v1.444h-5.918v2.199h5.918v3.682c0 2.502 2.032 4.534 4.534 4.534h2.466v-1.239c0-1.25-.436-2.45-1.239-3.414z"/></svg>
+            </a>
+            <a href="#ig-link" class="social-icon-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="icon"><path d="M12 2c2.716 0 3.056.012 4.12.062 1.066.05 1.791.218 2.427.464.673.255 1.258.608 1.838 1.186.58.577.934 1.164 1.186 1.838.246.636.414 1.36.464 2.426.05 1.066.062 1.406.062 4.12v2.36c0 2.716-.012 3.056-.062 4.12-.05 1.066-.218 1.791-.464 2.427-.255.673-.608 1.258-1.186 1.838-.577.58-.934.934-1.838 1.186-.636.246-1.36.414-2.426.464-1.066.05-1.406.062-4.12.062h-2.36c-2.716 0-3.056-.012-4.12-.062-1.066-.05-1.791-.218-2.427-.464-.673-.255-1.258-.608-1.838-1.186-.58-.577-.934-.934-1.186-1.838-.246-.636-.414-1.36-.464-2.426-.05-1.066-.062-1.406-.062-4.12v-2.36c0-2.716.012-3.056.062-4.12.05-1.066.218-1.791.464-2.427.255-.673.608-1.258 1.186-1.838.577-.58.934-.934 1.838-1.186.636-.246 1.36-.414 2.426-.464C8.944 2.012 9.284 2 12 2zm0 1.8c-2.656 0-2.969.011-4.04.062-1.07.05-1.574.218-1.922.355-.386.155-.717.332-1.048.663-.331.331-.508.662-.663 1.048-.137.348-.305.852-.355 1.922-.051 1.071-.062 1.384-.062 4.04v2.36c0 2.656.011 2.969.062 4.04.05 1.07.218 1.574.355 1.922.155.386.332.717.663 1.048.331.331.662.508 1.048.663.348.137.852.305 1.922.355 1.071.051 1.384.062 4.04.062h2.36c2.656 0 2.969-.011 4.04-.062 1.07-.05 1.574-.218 1.922-.355.386-.155.717-.332 1.048-.663.331-.331.508-.662.663-1.048.137-.348.305-.852.355-1.922.051-1.071.062-1.384.062-4.04v-2.36c0-2.656-.011-2.969-.062-4.04-.05-1.07-.218-1.574-.355-1.922-.155-.386-.332-.717-.663-1.048-.331-.331-.662-.508-1.048-.663-.348-.137-.852-.305-1.922-.355C14.969 3.811 14.656 3.8 12 3.8zm0 1.8c2.428 0 4.4 1.972 4.4 4.4s-1.972 4.4-4.4 4.4-4.4-1.972-4.4-4.4 1.972-4.4 4.4-4.4zm0 2.4c-1.105 0-2 .895-2 2s.895 2 2 2 2-.895 2-2-.895-2-2-2zM17.433 7.8c-.34 0-.616.276-.616.616s.276.616.616.616.616-.276.616-.616-.276-.616-.616-.616z"/></svg>
+            </a>
+            <!-- 更多社群媒體圖示可以自行加入 -->
+        </div>
+    </div>
+</body>
+</html>
